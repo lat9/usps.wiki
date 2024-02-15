@@ -1,1 +1,1 @@
-Welcome to the USPS shipping module's Wiki!
+Welcome to the USPS Web Tools API shipping module's Wiki!

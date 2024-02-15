@@ -1,4 +1,4 @@
-To use the USPS shipping module, you will need a _store-specific_ set of `USERNAME` and `PASSWORD` credentials.
+To use the USPS shipping module, you will need a _store-specific_ set of `USERID` and `PASSWORD` credentials.
 
 ## Register at the USPS Web Tools API Portal
 
@@ -20,7 +20,7 @@ Shortly after you submit the registration form, you'll receive an email from `re
 ```
 ***** Please DO NOT REPLY to this automated message. Contact information is provided below. *****
 
-Thank you for registering for the U. S. Postal Service's Web Tools Application Programming Interfaces (APIs).  Your credentials can be found below. If you are using third-party software, refer to your software provider for further instructions to begin using Web Tools with your application. Keep this email for your records and proceed to the next steps to complete integration.
+Thank you for registering for the U. S. Postal Service's Web Tools Application Programming Interfaces (APIs).  Your credentials can be found below.  If you are using third-party software, refer to your software provider for further instructions to begin using Web Tools with your application. Keep this email for your records and proceed to the next steps to complete integration.
 
 For Company:  <the company name you entered> Your Username is xxxxxxx Your Password is xxxxxxxx
 
@@ -37,4 +37,17 @@ Provide in your request for access:
 -	List of API(s) to which you would like access and expected volume (peak daily, weekly, monthly) – reference [www.usps.com/webtools](http://www.usps.com/webtools) for a complete list of APIs
 ```
 
-You're registering as a 'shipper' and the APIs used by the USPS shipping module are `RateV4` and `IntlV2`.
+## Request Access to the USPS Production Server
+The next step is to send an email to webtools@usps.gov (I used an email subject of "Access permissions request") to get access to the USPS production servers. Here's the email message I sent to USPS and received access within 24 hours:
+
+```
+I am requesting access to the USPS production server for the Web Tools API.
+
+- Username/UserID: <The value provided in the registration email>
+- USPS Mailer ID: n/a
+- Company Website: <The website you identified when you registered with USPS>
+- I ship products for my e-commerce website and use third-party software provided by https://github.com/lat9/usps to provide the connection from my website to the USPS servers.
+- I need access to the RatesV4 and IntlV2 APIs.
+
+Regards, your name
+```

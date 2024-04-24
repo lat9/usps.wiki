@@ -1,5 +1,9 @@
 To use the USPS shipping module, you will need a _store-specific_ set of `USERID` and `PASSWORD` credentials.
 
+- If you already have a record of **both** your `userid` and `password`, you are all set!
+- If you have your `userid`, but don't have a record of your `password`, see [this](../Forgot-or--Lost-Your-USPS-API-Password%3F) Wiki article for the steps needed to recover that password.
+- Otherwise, continue with the following steps to receive both the `userid` and `password` required.
+
 ## Register at the USPS Web Tools API Portal
 
 Start by navigating to https://www.usps.com/business/web-tools-apis/welcome.htm
